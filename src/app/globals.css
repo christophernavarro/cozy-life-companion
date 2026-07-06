@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+@theme {
+  /* Paleta cozy: tonos cálidos, tierra y pastel */
+  --color-cozy-cream: #fdf6ec;
+  --color-cozy-sand: #f5e6d3;
+  --color-cozy-peach: #f8c9a8;
+  --color-cozy-terracotta: #d98e73;
+  --color-cozy-wood: #a9744f;
+  --color-cozy-moss: #9caf88;
+  --color-cozy-sage: #c3d0b8;
+  --color-cozy-night: #4a4238;
+
+  --font-sans: var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  background-color: var(--color-cozy-cream);
+  color: var(--color-cozy-night);
+}
