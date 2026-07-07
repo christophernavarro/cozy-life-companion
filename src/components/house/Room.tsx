@@ -1,6 +1,6 @@
 import type { ReactNode } from "react";
 import { palette } from "@/utils/palette";
-import type { RoomLayout } from "@/utils/houseLayout";
+import { floorElevation, type RoomLayout } from "@/utils/houseLayout";
 
 interface RoomProps {
   layout: RoomLayout;
@@ -17,9 +17,10 @@ interface RoomProps {
 export function Room({ layout, floorColor = palette.floorWood, children }: RoomProps) {
   const [x, z] = layout.position;
   const [w, d] = layout.size;
+  const y = floorElevation(layout.floor);
 
   return (
-    <group position={[x, 0, z]}>
+    <group position={[x, y, z]}>
       {/* Piso */}
       <mesh receiveShadow position={[0, -0.09, 0]}>
         <boxGeometry args={[w - 0.06, 0.18, d - 0.06]} />

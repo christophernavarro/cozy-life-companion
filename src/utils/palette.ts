@@ -33,7 +33,15 @@ export const palette = {
   water: "#bcd8db",
   metal: "#cfc8bd",
 
+  // Exterior
+  roof: "#7e88a3",
+  roofDark: "#6a7390",
+  brick: "#b06a52",
+  stone: "#c9beb0",
+
   // Luz
   sunLight: "#fff1de",
   ambient: "#ffe9d2",
+  stringLight: "#ffd9a0",
+  windowGlow: "#ffca8a",
 } as const;
