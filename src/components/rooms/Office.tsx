@@ -51,7 +51,7 @@ export function Office() {
       </group>
 
       {/* Silla de escritorio */}
-      <Chair position={[0.2, 0, -0.9]} color={palette.terracotta} />
+      <Chair position={[0.2, 0, -0.9]} rotationY={Math.PI} color={palette.terracotta} />
 
       {/* Estantería */}
       <Bookshelf position={[-2.05, 0, -0.6]} rotationY={Math.PI / 2} width={1.4} />

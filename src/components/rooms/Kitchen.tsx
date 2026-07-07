@@ -47,10 +47,10 @@ export function Kitchen() {
 
       {/* Mesa con sillas */}
       <Table position={[0.9, 0, 0.9]} width={1.3} depth={1.3} />
-      <Chair position={[0.9, 0, 0.05]} rotationY={Math.PI} />
-      <Chair position={[0.9, 0, 1.75]} />
-      <Chair position={[0.05, 0, 0.9]} rotationY={-Math.PI / 2} />
-      <Chair position={[1.75, 0, 0.9]} rotationY={Math.PI / 2} />
+      <Chair position={[0.9, 0, 0.05]} />
+      <Chair position={[0.9, 0, 1.75]} rotationY={Math.PI} />
+      <Chair position={[0.05, 0, 0.9]} rotationY={Math.PI / 2} />
+      <Chair position={[1.75, 0, 0.9]} rotationY={-Math.PI / 2} />
     </Room>
   );
 }
