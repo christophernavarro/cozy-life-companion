@@ -31,6 +31,21 @@ npm run lint
 npm run build
 ```
 
-## Fase 2 — Casa básica ⏳
+## Fase 2 — Casa básica ✅ (2026-07-06)
+
+Casa 3D low poly estilo dollhouse con las 5 habitaciones del MVP y un hall de entrada.
+
+- `src/utils/palette.ts` — paleta cozy compartida de la escena
+- `src/utils/houseLayout.ts` — posiciones/tamaños de habitaciones (los usará el personaje en la Fase 4)
+- `src/components/house/HouseScene.tsx` — Canvas R3F, luz cálida de tarde, sombras suaves, OrbitControls limitado
+- `src/components/house/House.tsx` — terreno, plataforma, paredes (norte/oeste altas, resto bajas), divisiones con vanos de puerta
+- `src/components/house/Room.tsx` — base genérica de habitación
+- `src/components/house/furniture.tsx` — muebles reutilizables (lámpara, mesa, silla, planta, librero, alfombra)
+- `src/components/rooms/` — Bedroom, Kitchen, LivingRoom, Bathroom, Office como componentes independientes + registro `ROOM_COMPONENTS` (preparado para habitaciones premium)
+- `src/app/page.tsx` — escena a pantalla completa con carga dinámica sin SSR
+
+Verificación: `tsc --noEmit` ✅ · `eslint src` ✅ · probar con `npm run dev`.
+
+## Fase 3 — Personaje ⏳
 
 Pendiente.
